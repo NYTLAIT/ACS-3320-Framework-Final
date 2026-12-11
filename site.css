@@ -55,3 +55,53 @@ textarea {
 .card {
    background: var(--color-surface);
 }
+
+/* WIDGET */
+.mb-widget {
+   padding: var(--space-card);
+   background: var(--color-surface);
+   border: var(--border-width-sm) solid var(--color-border);
+   border-radius: var(--radius-md);
+   color: var(--color-text);
+   font-family: inherit;
+}
+
+.mb-title {
+   margin: 0 0 var(--space-sm);
+   color: var(--color-heading);
+   font-size: var(--type-subheading);
+}
+
+.mb-text {
+   margin: 0 0 var(--space-md);
+   font-size: inherit;
+}
+
+.mb-label {
+   margin: 0;
+   font-size: inherit;
+   font-weight: 600;
+}
+
+.mb-input {
+   padding: var(--space-control-block) var(--space-control-inline);
+   border: var(--border-width-sm) solid var(--color-border-strong);
+   border-radius: var(--radius-sm);
+   font-size: inherit;
+}
+
+.mb-button {
+   margin: 0;
+   padding: var(--space-control-block) var(--space-control-inline);
+   background: var(--color-accent);
+   border: var(--border-width-sm) solid var(--color-accent);
+   border-radius: var(--radius-sm);
+   color: var(--color-on-accent);
+   font-size: inherit;
+   font-weight: 600;
+}
+
+.mb-button:hover {
+   background: var(--color-accent-hover);
+   border-color: var(--color-accent-hover);
+}
