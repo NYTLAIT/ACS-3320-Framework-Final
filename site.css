@@ -2,8 +2,56 @@
    site.css: Fixit's page-specific CSS.
    Part 3 goes here. Don't edit your framework file for Part 3.
    ========================================================== */
+:root {
+   /* Color ramps: PRIVATE */
+   /* Color ramps: PRIVATE. Only used to build the roles below. */
+   --hue: 50;
+   --gray-50: oklch(0.98 0.005 var(--hue));
+   --gray-100: oklch(0.95 0.01 var(--hue));
+   --gray-200: oklch(0.90 0.01 var(--hue));
+   --gray-300: oklch(0.82 0.015 var(--hue));
+   --gray-500: oklch(0.55 0.02 var(--hue));
+   --gray-800: oklch(0.25 0.02 var(--hue));
+   --gray-900: oklch(0.18 0.02 var(--hue));
+   --accent-100: oklch(0.95 0.03 var(--hue));
+   --accent-250: oklch(0.85 0.07 var(--hue));
+   --accent-400: oklch(0.70 0.15 var(--hue));
+   --accent-500: oklch(0.55 0.18 var(--hue));
+   --accent-600: oklch(0.52 0.17 var(--hue));
+   --accent-700: oklch(0.46 0.17 var(--hue));
+   --accent-850: oklch(0.38 0.06 var(--hue));
+
+   /* Color roles: PUBLIC */
+   --color-bg: light-dark(var(--gray-100), var(--gray-900));
+   --color-surface: light-dark(var(--gray-50), var(--gray-800));
+
+   --color-heading: light-dark(var(--accent-800), var(--accent-300));
+   --color-text: light-dark(var(--gray-700), var(--gray-100));
+   --color-text-muted: light-dark(var(--gray-600), var(--gray-300));
+
+   --color-accent: light-dark(var(--accent-600), var(--accent-500));
+   --color-accent-hover: light-dark(var(--accent-700), var(--accent-400));
+   --color-accent-subtle: light-dark(var(--accent-200), var(--accent-900));
+   --color-on-accent: light-dark(var(--gray-50), var(--gray-900));
+   --color-focus: light-dark(var(--accent-600), var(--accent-400));
+
+   --color-border: light-dark(var(--accent-250), var(--accent-850));
+   --color-border-strong: light-dark(var(--accent-400), var(--accent-600));
+
+   --shadow: 0 4px 12px oklch(0 0 0 / 0.08);
+   --shadow-hover: 0 11px 18px light-dark(oklch(0.5 0.15 50 / 20%), oklch(0.7 0.15 50 / 20%));
+}
+
 .upcoming-events {
    display: grid;
    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
    gap: var(--space-grid-gap)
+}
+
+textarea {
+   background: var(--color-surface);
+}
+
+.card {
+   background: var(--color-surface);
 }
