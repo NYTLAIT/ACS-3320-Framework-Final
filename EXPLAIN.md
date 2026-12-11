@@ -1,0 +1,3 @@
+- Added surface color to the backgrounds of fields and table - make them stand out from the background - changed the input backgrounds too to color-bg so that there is contrast to the feild
+- Updated the font sizes of labels to make it have a heavier weight
+- Added padding and border radius to quote block

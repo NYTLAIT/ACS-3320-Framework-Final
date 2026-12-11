@@ -314,9 +314,12 @@
    }
 
    blockquote {
-      padding-left: var(--space-md);
+      padding: var(--space-md);
+      padding-left: var(--space-lg);
       border-left: var(--border-width-md) solid var(--color-accent);
       color: var(--color-heading);
+      background: var(--color-surface);
+      border-radius: var(--radius-sm);
    }
 
    /* Links: a and its states */
@@ -471,6 +474,7 @@
    /* Tables: table, caption, th, td */
    table {
       border-collapse: collapse;
+      background: var(--color-surface);
    }
 
    caption {
@@ -502,6 +506,7 @@
       padding: var(--space-sm) var(--space-md);
       border: var(--border-width-sm) solid var(--color-border);
       border-radius: var(--radius-md);
+      background: var(--color-surface)
    }
 
    /* The gap is the only spacing between a form's children */
@@ -525,6 +530,7 @@
       display: inline-block;
       padding-block: var(--space-xs);
       color: var(--color-heading);
+      font-weight: 600;
    }
 
    input:not([type="range"]),
@@ -540,7 +546,7 @@
    input:not([type="range"]),
    select,
    textarea {
-      background: var(--color-surface);
+      background: var(--color-bg);
       color: var(--color-text);
       transition: border-color var(--duration-fast) var(--ease-in-out);
    }
@@ -613,6 +619,7 @@
    /* Misc: details, summary, ::selection */
    summary {
       cursor: pointer;
+      font-size: var(--font-size-lg);
    }
 
    details[open]>summary {
@@ -801,6 +808,10 @@
 
    .mb-sm {
       margin-bottom: var(--space-sm);
+   }
+
+   .nav-brand {
+      text-decoration: none;
    }
 }
 

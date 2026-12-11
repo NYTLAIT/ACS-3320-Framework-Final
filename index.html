@@ -19,7 +19,7 @@
 <body>
 
   <header>
-    <p><a href="#">Fixit Repair Café</a></p>
+    <p><a href="#" class="nav-brand">Fixit Repair Café</a></p>
     <nav aria-label="Main">
       <ul>
         <li><a href="#" aria-current="page">Home</a></li>
@@ -34,7 +34,8 @@
 
     <section>
       <h1>Don't throw it out. Fix it.</h1>
-      <p>Bring your broken things to a Fixit Repair Café. Volunteer fixers help you repair lamps, toasters, clothes,
+      <p class="lede">Bring your broken things to a Fixit Repair Café. Volunteer fixers help you repair lamps, toasters,
+        clothes,
         bikes, and more, <strong>for free</strong>. Last year our community kept over two tons of stuff out of the
         landfill.</p>
       <p>
@@ -50,29 +51,32 @@
     <section id="events">
       <h2>Upcoming events</h2>
 
-      <article class="card">
-        <img src="images/lamps.svg" alt="" width="600" height="400">
-        <h3>Lamp &amp; Electronics Night</h3>
-        <p>Tue, Jan 12 · 6–8 PM · Main Library</p>
-        <p>Flickering lamps, dead radios, chargers that only work at an angle.</p>
-        <a href="#" class="button">Book a spot</a>
-      </article>
+      <div class="flex">
+        <article class="card">
+          <img src="images/lamps.svg" alt="" width="600" height="400">
+          <h3>Lamp &amp; Electronics Night</h3>
+          <p>Tue, Jan 12 · 6–8 PM · Main Library</p>
+          <p>Flickering lamps, dead radios, chargers that only work at an angle.</p>
+          <a href="#" class="button">Book a spot</a>
+        </article>
 
-      <article class="card">
-        <img src="images/sewing.svg" alt="" width="600" height="400">
-        <h3>Mending Circle</h3>
-        <p>Sat, Jan 16 · 10 AM–1 PM · Westside Community Center</p>
-        <p>Holes, hems, zippers, and buttons. Bring thread if you have it.</p>
-        <a href="#" class="button">Book a spot</a>
-      </article>
+        <article class="card">
+          <img src="images/sewing.svg" alt="" width="600" height="400">
+          <h3>Mending Circle</h3>
+          <p>Sat, Jan 16 · 10 AM–1 PM · Westside Community Center</p>
+          <p>Holes, hems, zippers, and buttons. Bring thread if you have it.</p>
+          <a href="#" class="button">Book a spot</a>
+        </article>
 
-      <article class="card">
-        <img src="images/bikes.svg" alt="" width="600" height="400">
-        <h3>Bike Tune-Up Day</h3>
-        <p>Sun, Jan 24 · 9 AM–12 PM · Fixit Garage</p>
-        <p>Brakes, gears, flats, and chains. Sold out: join the waitlist at the door.</p>
-        <button type="button" disabled>Sold out</button>
-      </article>
+        <article class="card">
+          <img src="images/bikes.svg" alt="" width="600" height="400">
+          <h3>Bike Tune-Up Day</h3>
+          <p>Sun, Jan 24 · 9 AM–12 PM · Fixit Garage</p>
+          <p>Brakes, gears, flats, and chains. Sold out: join the waitlist at the door.</p>
+          <button type="button" disabled>Sold out</button>
+        </article>
+      </div>
+
     </section>
 
     <section>
@@ -151,7 +155,8 @@
 
     <section id="volunteer">
       <h2>Become a fixer</h2>
-      <p>Good with a screwdriver or a sewing machine? You don't need to be an expert. You need to be patient.</p>
+      <p class="lede">Good with a screwdriver or a sewing machine? You don't need to be an expert. You need to be
+        patient.</p>
 
       <form>
         <fieldset>
