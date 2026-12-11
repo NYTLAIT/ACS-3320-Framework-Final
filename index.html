@@ -51,7 +51,7 @@
     <section id="events">
       <h2>Upcoming events</h2>
 
-      <div class="flex">
+      <div class="upcoming-events">
         <article class="card">
           <img src="images/lamps.svg" alt="" width="600" height="400">
           <h3>Lamp &amp; Electronics Night</h3>
@@ -96,7 +96,7 @@
     <section>
       <h2>What we fix</h2>
       <table>
-        <caption>Common repairs and what to bring</caption>
+        <caption class="mb-sm">Common repairs and what to bring</caption>
         <thead>
           <tr>
             <th scope="col">Item</th>
@@ -180,19 +180,31 @@
 
         <fieldset>
           <legend>When can you help?</legend>
-          <input id="weekday" name="when" type="radio" value="weekday">
-          <label for="weekday">Weekday evenings</label>
-          <input id="weekend" name="when" type="radio" value="weekend">
-          <label for="weekend">Weekend mornings</label>
-          <input id="either" name="when" type="radio" value="either" checked>
-          <label for="either">Either</label>
+          <div>
+            <input id="weekday" name="when" type="radio" value="weekday">
+            <label for="weekday">Weekday evenings</label>
+          </div>
+
+          <div>
+            <input id="weekend" name="when" type="radio" value="weekend">
+            <label for="weekend">Weekend mornings</label>
+          </div>
+
+          <div>
+            <input id="either" name="when" type="radio" value="either" checked>
+            <label for="either">Either</label>
+          </div>
+
         </fieldset>
 
         <label for="notes">Anything else?</label>
         <textarea id="notes" name="notes" rows="4"></textarea>
 
-        <input id="tools" name="tools" type="checkbox">
-        <label for="tools">I have my own tools</label>
+        <div>
+          <input id="tools" name="tools" type="checkbox">
+          <label for="tools">I have my own tools</label>
+        </div>
+
 
         <button type="submit">Sign me up</button>
       </form>
