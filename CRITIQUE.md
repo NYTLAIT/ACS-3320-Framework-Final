@@ -1,0 +1,13 @@
+Observation → Impact → Fix
+- The Hook doesnt seem to have a great heirachy - Not the first thing I look at - Make it bigger, change the font color, add a border
+- The brand has an underline - Not typically seen, makes it look a bit like the navigations - Remove decorations
+- Bold for the location doesnt show up very well on dark mode - Cannot be seen very well, loses its need to be seen - turn into an alert/add alert class
+- Pictures go down and take up 2/5ths of the page on desktop - makes it hard to read and no clear divider - Turn into cards
+- Links for booking a spot is a link - Its not visible at all - add btn class
+- Numbers on decorations is not very prominent - Does not split it up very well - bold the decorations if possible
+- Table color is the same as background - Blends into the background - change background color to surface
+- Same as above for code block
+- Same as above for accordions
+- Labels for light mode are the same as above
+- Primary button color on soft - does not catch attention - Change the button color to something that pops
+- The radios and checkboxes appear a line above th elabel - looks very wonky - Fix using flex
